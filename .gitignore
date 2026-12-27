@@ -11,6 +11,9 @@ node_modules/
 dist/
 build/
 
+# Deployment metadata
+.vercel/
+
 # Logs & OS files
 *.log
 npm-debug.log*
